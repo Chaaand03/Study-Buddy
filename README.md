@@ -50,6 +50,14 @@
 
 _Add screenshots here — place them in `/assets` or `/docs` and include Markdown image tags:_
 
+<img width="1710" height="949" alt="Screenshot 2025-10-03 at 10 33 39 AM" src="https://github.com/user-attachments/assets/b53d62e5-f7e7-44ca-aad4-cdc965ad0976" />
+
+
+<img width="1700" height="953" alt="Screenshot 2025-10-03 at 10 34 41 AM" src="https://github.com/user-attachments/assets/c6e8677a-5408-4b7a-aa54-5534346addf9" />
+
+
+<img width="1705" height="950" alt="Screenshot 2025-10-03 at 10 35 15 AM" src="https://github.com/user-attachments/assets/e73ebc14-210f-492d-a2be-1ccf13ed2b10" />
+
 
 ---
 
